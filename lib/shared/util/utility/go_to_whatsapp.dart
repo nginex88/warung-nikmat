@@ -18,8 +18,6 @@ class GoToWhatsApp {
           "https://api.whatsapp.com/send?phone=$phoneNumber=${Uri.parse(message)}";
     }
 
-    print(url);
-
     if (!await launchUrl(Uri.parse(url),
         mode: LaunchMode.externalNonBrowserApplication)) {
       throw 'Could not launch $url';

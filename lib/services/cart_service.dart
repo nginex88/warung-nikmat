@@ -36,13 +36,11 @@ class CartService {
     }
 
     saveToLocalStorage();
-    print('Successfully: $cart');
   }
 
   removeCart(String id) {
     cart.removeWhere((element) => element["id"] == id);
     saveToLocalStorage();
-    print('Successfully: $cart');
   }
 
   emptyCart() {
@@ -53,7 +51,6 @@ class CartService {
     var targetIndex = cart.indexWhere((waste) => waste["id"] == id);
     cart[targetIndex]["quantity"]++;
     saveToLocalStorage();
-    print('Successfully: $cart');
   }
 
   reduceQuantity(String id) {
@@ -61,7 +58,6 @@ class CartService {
     if (cart[targetIndex]["quantity"] > 1) {
       cart[targetIndex]["quantity"]--;
       saveToLocalStorage();
-      print('Successfully: $cart');
     }
   }
 

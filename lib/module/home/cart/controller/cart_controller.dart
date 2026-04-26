@@ -78,7 +78,6 @@ class CartController extends State<CartView> implements MvcController {
             }
 
             CartService().emptyCart();
-            print("cart now ${CartService().cart}");
 
             Get.back();
             if (!isAdmin) {
