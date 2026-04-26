@@ -93,7 +93,6 @@ class _ProductCardState extends State<ProductCard> {
                       if (!widget.isPosAdmin) {
                         MainNavigationController.instance.setState(() {});
                       }
-                      print(CartService().cart);
                       showSuccess();
                     },
                     backgroundColor: warningColor,

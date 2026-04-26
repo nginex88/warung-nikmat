@@ -66,7 +66,6 @@ class _FozFormTimePickerState extends State<FozFormTimePicker> {
             );
           },
         );
-        print("pickedTime: $pickedTime");
         selectedValue = pickedTime;
         controller.text = getFormattedValue();
         setState(() {});

@@ -26,7 +26,6 @@ class _QrCodeScannerViewState extends State<QrCodeScannerView> {
         onDetect: (barcode, args) {
           qrCode = barcode.rawValue;
           if (qrCode != null) {
-            print("YOUR QR CODE is $qrCode");
             Get.back();
           }
         },

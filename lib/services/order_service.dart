@@ -27,8 +27,7 @@ class OrderService {
         'user': user,
         'created_at': DateTime.now().toString(),
         'updated_at': DateTime.now().toString(),
-      }, SetOptions(merge: true)).then(
-          (value) => print('Data berhasil disimpan'));
+      }, SetOptions(merge: true));
     } catch (e) {
       throw Exception('Data gagal disimpan, silahkan dicoba lagi');
     }
@@ -47,8 +46,7 @@ class OrderService {
       firestore.collection('orders').doc(id).set({
         'status': "Selesai",
         'updated_at': DateTime.now().toString(),
-      }, SetOptions(merge: true)).then(
-          (value) => print('Data berhasil disimpan'));
+      }, SetOptions(merge: true));
     } catch (e) {
       throw Exception('Data gagal disimpan, silahkan dicoba lagi');
     }
@@ -59,8 +57,7 @@ class OrderService {
       firestore.collection('orders').doc(id).set({
         'status': "Ditolak",
         'updated_at': DateTime.now().toString(),
-      }, SetOptions(merge: true)).then(
-          (value) => print('Data berhasil disimpan'));
+      }, SetOptions(merge: true));
     } catch (e) {
       throw Exception('Data gagal disimpan, silahkan dicoba lagi');
     }
@@ -73,8 +70,7 @@ class OrderService {
         'status': "Selesai",
         'user': userData,
         'updated_at': DateTime.now().toString(),
-      }, SetOptions(merge: true)).then(
-          (value) => print('Data berhasil disimpan'));
+      }, SetOptions(merge: true));
     } catch (e) {
       throw Exception('Data gagal disimpan, silahkan dicoba lagi');
     }

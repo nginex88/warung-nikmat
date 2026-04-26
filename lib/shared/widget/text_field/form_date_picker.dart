@@ -63,8 +63,6 @@ class _FozFormDatePickerState extends State<FozFormDatePicker> {
         setState(() {});
 
         widget.onChanged(DateFormat('yyyy-MM-dd').format(selectedValue!));
-        print(
-            'Date Picker: ${DateFormat('yyyy-MM-dd').format(selectedValue!)}');
       },
       child: Container(
         decoration: BoxDecoration(borderRadius: radiusPrimary),

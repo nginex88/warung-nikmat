@@ -21,7 +21,6 @@ class WishlistService {
     }
 
     saveToLocalStorage();
-    print('Successfully: $wishlist');
   }
 
   isWishlist(ProductModel product) {
@@ -35,6 +34,5 @@ class WishlistService {
   removeWishlist(String id) {
     wishlist.removeWhere((element) => element["id"] == id);
     saveToLocalStorage();
-    print('Successfully: $wishlist');
   }
 }

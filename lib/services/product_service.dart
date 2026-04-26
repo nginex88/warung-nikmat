@@ -13,7 +13,6 @@ class ProductService {
           .snapshots()
           .map((QuerySnapshot list) {
         var result = list.docs.map<ProductModel>((DocumentSnapshot message) {
-          // print(message.data());
           return ProductModel.fromJson(message.data() as Map<String, dynamic>);
         }).toList();
 
@@ -45,8 +44,7 @@ class ProductService {
         'photoUrl': photoUrl,
         'created_at': DateTime.now().toString(),
         'updated_at': DateTime.now().toString(),
-      }, SetOptions(merge: true)).then(
-          (value) => print('Data berhasil disimpan'));
+      }, SetOptions(merge: true));
     } catch (e) {
       throw Exception('Data gagal disimpan, silahkan dicoba lagi');
     }
@@ -66,8 +64,7 @@ class ProductService {
         'type': type,
         'photoUrl': photoUrl,
         'updated_at': DateTime.now().toString(),
-      }, SetOptions(merge: true)).then(
-          (value) => print('Data berhasil disimpan'));
+      }, SetOptions(merge: true));
     } catch (e) {
       throw Exception('Data gagal disimpan, silahkan dicoba lagi');
     }
@@ -80,8 +77,7 @@ class ProductService {
       firestore
           .collection('products')
           .doc(id)
-          .delete()
-          .then((value) => print('Data berhasil disimpan'));
+          .delete();
     } catch (e) {
       throw Exception('Data gagal disimpan, silahkan dicoba lagi');
     }

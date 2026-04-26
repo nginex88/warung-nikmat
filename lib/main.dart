@@ -28,7 +28,6 @@ class MyApp extends StatelessWidget {
       home: StreamBuilder<User?>(
         stream: FirebaseAuthService().authState,
         builder: (context, snapshot) {
-          print('state: ${snapshot.connectionState} - ${snapshot.hasData}');
           if (snapshot.connectionState == ConnectionState.waiting) {
             return SpinKitPouringHourGlass(
               color: primaryColor,
